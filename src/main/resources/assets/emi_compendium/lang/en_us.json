@@ -68,5 +68,14 @@
   "emi_compendium.recipe.breeding.offspring": "Offspring",
   "emi_compendium.recipe.breeding.tamed": "Both parents must be tamed",
   "emi.category.emi_compendium.smithing": "Smithing Trim Viewer",
-  "emi_compendium.recipe.smithing.any_item": "Use any item!"
+  "emi_compendium.recipe.smithing.any_item": "Use any item!",
+  "emi_compendium.draconic_insight_ref.family.relay": "A relay links crystals together and extends the energy network.",
+  "emi_compendium.draconic_insight_ref.family.direct_io": "Direct I/O exchanges energy with a machine on the attached face. Its mode chooses input or output.",
+  "emi_compendium.draconic_insight_ref.family.wireless": "Wireless crystals exchange energy with bound devices. Check the linked device and the direction of transfer.",
+  "emi_compendium.draconic_insight_ref.family.binder": "Use the Crystal Binder to configure links between compatible energy devices.",
+  "emi_compendium.draconic_insight_ref.binder.links": "Use the Binder prompts to select, connect, or unlink devices.",
+  "emi_compendium.draconic_insight_ref.crystal.links": "Use the Crystal Binder to set up links. Check current status on the crystal.",
+  "emi_compendium.draconic_insight_ref.tier.draconium": "Tier: Draconium.",
+  "emi_compendium.draconic_insight_ref.tier.wyvern": "Tier: Wyvern.",
+  "emi_compendium.draconic_insight_ref.tier.draconic": "Tier: Draconic."
 }

@@ -68,5 +68,14 @@
   "emi_compendium.recipe.breeding.offspring": "Потомство",
   "emi_compendium.recipe.breeding.tamed": "Оба родителя должны быть приручены",
   "emi.category.emi_compendium.smithing": "Просмотр кузнечной отделки",
-  "emi_compendium.recipe.smithing.any_item": "Подойдёт любой предмет!"
+  "emi_compendium.recipe.smithing.any_item": "Подойдёт любой предмет!",
+  "emi_compendium.draconic_insight_ref.family.relay": "Релейный кристалл связывает кристаллы между собой и расширяет энергетическую сеть.",
+  "emi_compendium.draconic_insight_ref.family.direct_io": "Кристалл прямого ввода/вывода обменивается энергией с машиной через сторону подключения. Режим определяет направление.",
+  "emi_compendium.draconic_insight_ref.family.wireless": "Беспроводной кристалл обменивается энергией с привязанными устройствами. Проверьте устройство и направление передачи.",
+  "emi_compendium.draconic_insight_ref.family.binder": "Привязчик кристаллов настраивает связи между совместимыми энергетическими устройствами.",
+  "emi_compendium.draconic_insight_ref.binder.links": "Следуйте подсказкам привязчика, чтобы выбрать устройство, создать или разорвать связь.",
+  "emi_compendium.draconic_insight_ref.crystal.links": "Настройте связи привязчиком кристаллов. Текущее состояние можно посмотреть на самом кристалле.",
+  "emi_compendium.draconic_insight_ref.tier.draconium": "Уровень: драконий.",
+  "emi_compendium.draconic_insight_ref.tier.wyvern": "Уровень: виверна.",
+  "emi_compendium.draconic_insight_ref.tier.draconic": "Уровень: драконический."
 }

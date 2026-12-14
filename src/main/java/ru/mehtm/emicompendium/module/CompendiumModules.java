@@ -1,8 +1,10 @@
 package ru.mehtm.emicompendium.module;
 
 import dev.emi.emi.api.EmiRegistry;
+import net.neoforged.fml.ModList;
 import ru.mehtm.emicompendium.EmiCompendium;
 import ru.mehtm.emicompendium.api.CompendiumModule;
+import ru.mehtm.emicompendium.module.draconic.DraconicInsightModule;
 import ru.mehtm.emicompendium.module.professions.VillagerProfessionModule;
 import ru.mehtm.emicompendium.module.smithing.SmithingViewerModule;
 import ru.mehtm.emicompendium.module.vanilla.BeaconConduitModule;
@@ -10,17 +12,25 @@ import ru.mehtm.emicompendium.module.vanilla.BreedingModule;
 import ru.mehtm.emicompendium.module.vanilla.MobEffectModule;
 import dev.emi.emi.api.EmiInitRegistry;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public final class CompendiumModules {
-    private static final List<CompendiumModule> MODULES =
-        List.of(
+    private static final List<CompendiumModule> MODULES = createModules();
+
+    private static List<CompendiumModule> createModules() {
+        List<CompendiumModule> modules = new ArrayList<>(List.of(
             new BeaconConduitModule(),
             new VillagerProfessionModule(),
             new MobEffectModule(),
             new BreedingModule(),
             new SmithingViewerModule()
-        );
+        ));
+        if (ModList.get().isLoaded("draconicevolution")) {
+            modules.add(new DraconicInsightModule());
+        }
+        return List.copyOf(modules);
+    }
 
     private CompendiumModules() {
     }
@@ -28,7 +38,7 @@ public final class CompendiumModules {
     /** Own modules that duplicate a bundled jar module are skipped (breeding → Just Enough Breeding). */
     private static boolean isEnabled(CompendiumModule module) {
         if ("breeding".equals(module.id())) {
-            return !net.neoforged.fml.ModList.get().isLoaded("justenoughbreeding");
+            return !ModList.get().isLoaded("justenoughbreeding");
         }
         if ("smithing".equals(module.id())) {
             // The official Smithing Template Viewer may ship its own EMI plugin;
